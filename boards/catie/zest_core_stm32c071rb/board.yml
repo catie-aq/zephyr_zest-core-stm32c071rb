@@ -1,0 +1,11 @@
+board:
+  name: zest_core_stm32c071rb
+  vendor: catie
+  socs:
+    - name: stm32c071xx
+  revision:
+    format: "major.minor.patch"
+    default: "1.0.0"
+    exact: true
+    revisions:
+      - name: "1.0.0"
