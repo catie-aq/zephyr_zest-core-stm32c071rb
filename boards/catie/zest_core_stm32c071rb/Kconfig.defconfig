@@ -1,6 +1,0 @@
-# Copyright (c) 2025 CATIE
-# SPDX-License-Identifier: Apache-2.0
-
-if BOARD_ZEST_CORE_STM32C071RB
-
-endif # BOARD_ZEST_CORE_STM32C071RB
